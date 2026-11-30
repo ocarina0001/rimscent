@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\pawn_scenttracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|solutionrelative:pawn_scenttracker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\ocarina-scent-framework\\1.6\\source\\rimscentreworked\\pawncapacityworker_smell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|solutionrelative:pawncapacityworker_smell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\ocarina-scent-framework\\1.6\\source\\rimscentreworked\\modextension_scent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|solutionrelative:modextension_scent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\ocarina-scent-framework\\1.6\\source\\rimscentreworked\\rimscentreworkedsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|solutionrelative:rimscentreworkedsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\rimscentreworkedmod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|solutionrelative:rimscentreworkedmod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|c:\\program files (x86)\\steam\\steamapps\\common\\rimworld\\mods\\ocarina-scent-framework\\1.6\\source\\rimscentreworked\\modextension_dysosmic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A45B595-81EC-4D19-8513-1D4C069D4D7E}|RimScentReworked.csproj|solutionrelative:modextension_dysosmic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ModExtension_Dysosmic.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\ModExtension_Dysosmic.cs",
+              "RelativeDocumentMoniker": "ModExtension_Dysosmic.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\ModExtension_Dysosmic.cs",
+              "RelativeToolTip": "ModExtension_Dysosmic.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T22:59:18.582Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ModExtension_Scent.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\ModExtension_Scent.cs",
+              "RelativeDocumentMoniker": "ModExtension_Scent.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\ModExtension_Scent.cs",
+              "RelativeToolTip": "ModExtension_Scent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T22:59:18.132Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RimScentReworkedSettings.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\RimScentReworkedSettings.cs",
+              "RelativeDocumentMoniker": "RimScentReworkedSettings.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\RimScentReworkedSettings.cs",
+              "RelativeToolTip": "RimScentReworkedSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T22:59:16.496Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PawnCapacityWorker_Smell.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\PawnCapacityWorker_Smell.cs",
+              "RelativeDocumentMoniker": "PawnCapacityWorker_Smell.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\PawnCapacityWorker_Smell.cs",
+              "RelativeToolTip": "PawnCapacityWorker_Smell.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T22:59:14.097Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RimScentReworkedMod.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\RimScentReworkedMod.cs",
+              "RelativeDocumentMoniker": "RimScentReworkedMod.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\RimScentReworkedMod.cs",
+              "RelativeToolTip": "RimScentReworkedMod.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T22:56:32.258Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pawn_ScentTracker.cs",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\Pawn_ScentTracker.cs",
+              "RelativeDocumentMoniker": "Pawn_ScentTracker.cs",
+              "ToolTip": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\RimWorld\\Mods\\ocarina-scent-framework\\1.6\\Source\\RimScentReworked\\Pawn_ScentTracker.cs",
+              "RelativeToolTip": "Pawn_ScentTracker.cs",
+              "ViewState": "AgIAAFgBAAAAAAAAAADwv2QBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T22:51:21.324Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

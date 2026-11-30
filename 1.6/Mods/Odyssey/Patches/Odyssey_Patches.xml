@@ -118,4 +118,32 @@
         </nomatch>
     </Operation>
 
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs/ThingDef[@Name="FishBase"]/modExtensions</xpath>
+        <match Class="PatchOperationAdd">            <!-- mod extensions exists here -->
+            <xpath>Defs/ThingDef[@Name="FishBase"]/modExtensions</xpath>
+            <value>
+                <li Class="RimScentReworked.ModExtension_Scent">
+                    <thought>RimScent_Fishy</thought>
+                    <anosmicTraits>
+                        <li MayRequire="vanillaexpanded.vcef">VCEF_Fisherman</li>
+                    </anosmicTraits>
+                </li>
+            </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">            <!-- modextensions does not exist here, so we add it ourselves-->
+            <xpath>Defs/ThingDef[@Name="FishBase"]</xpath>
+            <value>
+                <modExtensions>
+                    <li Class="RimScentReworked.ModExtension_Scent">
+                        <thought>RimScent_Fishy</thought>
+                        <anosmicTraits>
+                            <li MayRequire="vanillaexpanded.vcef">VCEF_Fisherman</li>
+                        </anosmicTraits>
+                    </li>
+                </modExtensions>
+            </value>
+        </nomatch>
+    </Operation>
+
 </Patch>

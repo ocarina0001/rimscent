@@ -77,6 +77,9 @@
             <value>
                 <li Class="RimScentReworked.ModExtension_Scent">
                     <thought>RimScent_TrashScent</thought>
+                    <dysosmicGenes>
+                        <li MayRequire="sarg.alphagenes">AG_Filthy</li>
+                    </dysosmicGenes>
                 </li>
             </value>
         </match>
@@ -86,6 +89,9 @@
                 <modExtensions>
                     <li Class="RimScentReworked.ModExtension_Scent">
                         <thought>RimScent_TrashScent</thought>
+                        <dysosmicGenes>
+                            <li MayRequire="sarg.alphagenes">AG_Filthy</li>
+                        </dysosmicGenes>
                     </li>
                 </modExtensions>
             </value>
@@ -155,6 +161,9 @@
             <value>
                 <li Class="RimScentReworked.ModExtension_Scent">
                     <thought>RimScent_DirtScent</thought>
+                    <dysosmicGenes>
+                        <li MayRequire="sarg.alphagenes">AG_Filthy</li>
+                    </dysosmicGenes>
                 </li>
             </value>
         </match>
@@ -164,6 +173,9 @@
                 <modExtensions>
                     <li Class="RimScentReworked.ModExtension_Scent">
                         <thought>RimScent_DirtScent</thought>
+                        <dysosmicGenes>
+                            <li MayRequire="sarg.alphagenes">AG_Filthy</li>
+                        </dysosmicGenes>
                     </li>
                 </modExtensions>
             </value>

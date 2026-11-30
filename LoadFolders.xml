@@ -21,8 +21,33 @@
         <li IfModActive="oskarpotocki.vfe.medieval2">1.6/Mods/Vanilla Factions Expanded - Medieval 2</li>
         <li IfModActive="ceteam.combatextended">1.6/Mods/Combat Extended</li>
         <li IfModActive="sumika.overflowingflowers">1.6/Mods/Overflowing Flowers</li>
-        <li IfModActive="rah.rbse">1.6/Mods/RBSE</li>
-        <li IfModActive="vat.epoeforked">1.6/Mods/EPOE</li>
         <li IfModActive="vanillaexpanded.gravship">1.6/Mods/Vanilla Gravship Expanded</li>
+        <li IfModActive="sarg.alphacrafts">1.6/Mods/Alpha Crafts</li>
+        <li IfModActive="vanillaexpanded.vcef">1.6/Mods/Vanilla Fishing Expanded</li>
     </v1.6>
+    <v1.7>
+        <li>1.6</li>
+        <li>Common</li>
+        <li IfModActive="ludeon.rimworld.royalty">1.6/Mods/Royalty</li>
+        <li IfModActive="ludeon.rimworld.ideology">1.6/Mods/Ideology</li>
+        <li IfModActive="ludeon.rimworld.biotech">1.6/Mods/Biotech</li>
+        <li IfModActive="ludeon.rimworld.anomaly">1.6/Mods/Anomaly</li>
+        <li IfModActive="ludeon.rimworld.odyssey">1.6/Mods/Odyssey</li>
+        <li IfModActive="dubwise.dubsbadhygiene">1.6/Mods/Dubs Bad Hygiene</li>
+        <li IfModActive="vanillaexpanded.vfecore">1.6/Mods/Vanilla Furniture Expanded</li>
+        <li IfModActive="vanillaexpanded.vfepower">1.6/Mods/Vanilla Furniture Expanded - Power</li>
+        <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule">1.6/Mods/Vanilla Factions Expanded - Settlers</li>
+        <li IfModActive="oskarpotocki.vfe.classical">1.6/Mods/Vanilla Factions Expanded - Classical</li>
+        <li IfModActive="vanillaexpanded.varme">1.6/Mods/Vanilla Armour Expanded</li>
+        <li IfModActive="vanillaexpanded.vappe">1.6/Mods/Vanilla Apparel Expanded</li>
+        <li IfModActive="vanillaexpanded.vchemfuele">1.6/Mods/Vanilla Chemfuel Expanded</li>
+        <li IfModActive="oskarpotocki.vfe.empire">1.6/Mods/Vanilla Factions Expanded - Empire</li>
+        <li IfModActive="vanillaexpanded.recycling">1.6/Mods/Vanilla Recycling Expanded</li>
+        <li IfModActive="oskarpotocki.vfe.medieval2">1.6/Mods/Vanilla Factions Expanded - Medieval 2</li>
+        <li IfModActive="ceteam.combatextended">1.6/Mods/Combat Extended</li>
+        <li IfModActive="sumika.overflowingflowers">1.6/Mods/Overflowing Flowers</li>
+        <li IfModActive="vanillaexpanded.gravship">1.6/Mods/Vanilla Gravship Expanded</li>
+        <li IfModActive="sarg.alphacrafts">1.6/Mods/Alpha Crafts</li>
+        <li IfModActive="vanillaexpanded.vcef">1.6/Mods/Vanilla Fishing Expanded</li>
+    </v1.7>
 </loadFolders>

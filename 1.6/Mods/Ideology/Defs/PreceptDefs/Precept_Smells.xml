@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+
+    <!-- these precepts are hard coded into Pawn_ScentTracker.cs
+     i COULD write a way in the modextension to allow specific precepts to ignore a smell
+     but for 99.99% of people that's not necessary and will never be used
+     if you REALLY need that functionality please let me know
+     -ocarina -->
+
+    <IssueDef>
+        <defName>OCARINA_IssueSmell</defName>
+        <label>smell</label>
+        <iconPath>UI/Issues/Smell</iconPath>
+    </IssueDef>
+
+    <PreceptDef>
+        <defName>OCARINA_BadSmellIgnored</defName>
+        <issue>OCARINA_IssueSmell</issue>
+        <label>bad ignored</label>
+        <description>The best way to avoid bad smells is to simply plug your nose and hold your breath.</description>
+        <impact>Medium</impact>
+        <displayOrderInImpact>90</displayOrderInImpact>
+    </PreceptDef>
+    <PreceptDef>
+        <defName>OCARINA_GoodSmellIgnored</defName>
+        <issue>OCARINA_IssueSmell</issue>
+        <label>good ignored</label>
+        <description>It's better for us to ignore the good smells, for perhaps we don't deserve it.</description>
+        <impact>High</impact>
+        <displayOrderInImpact>95</displayOrderInImpact>
+    </PreceptDef>
+    <PreceptDef>
+        <defName>OCARINA_AllSmellIgnored</defName>
+        <issue>OCARINA_IssueSmell</issue>
+        <label>all ignored</label>
+        <description>Smells, both good and bad, should be ignored in totality.</description>
+        <impact>High</impact>
+        <displayOrderInImpact>100</displayOrderInImpact>
+    </PreceptDef>
+
+</Defs>

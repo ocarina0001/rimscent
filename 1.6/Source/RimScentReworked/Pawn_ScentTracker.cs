@@ -14,6 +14,9 @@ namespace RimScentReworked
         private static HashSet<ThingDef> ScentThingDefs;
         private static HashSet<HediffDef> ScentHediffDefs;
         private static bool cacheBuilt;
+        private static PreceptDef BadSmellIgnoredDef;
+        private static PreceptDef GoodSmellIgnoredDef;
+        private static PreceptDef AllSmellIgnoredDef;
 
         private static void EnsureCacheBuilt()
         {
@@ -33,6 +36,9 @@ namespace RimScentReworked
                 if (ext?.thought != null) ScentHediffDefs.Add(d);
             }
             cacheBuilt = true;
+            BadSmellIgnoredDef = DefDatabase<PreceptDef>.GetNamedSilentFail("OCARINA_BadSmellIgnored");
+            GoodSmellIgnoredDef = DefDatabase<PreceptDef>.GetNamedSilentFail("OCARINA_GoodSmellIgnored");
+            AllSmellIgnoredDef = DefDatabase<PreceptDef>.GetNamedSilentFail("OCARINA_AllSmellIgnored");
         }
         private int scentTickOffset;
         private ThoughtDef activeThought;
@@ -50,6 +56,12 @@ namespace RimScentReworked
             if (pawn.IsAnimal) return;
             if (pawn == null || !pawn.Spawned || pawn.needs?.mood == null) return;
             if (!PawnAllowedToSmell(pawn))
+            {
+                ClearThought(pawn);
+                return;
+            }
+            EnsureCacheBuilt();
+            if (pawn.Ideo != null && AllSmellIgnoredDef != null && pawn.Ideo.HasPrecept(AllSmellIgnoredDef))
             {
                 ClearThought(pawn);
                 return;
@@ -178,6 +190,8 @@ namespace RimScentReworked
                 if (ext?.thought != null)
                     scentsToApply.Add(ext.thought);
             }
+            if (pawn.Ideo != null)
+                scentsToApply.RemoveAll(t => PawnIgnoresScent(pawn, t));
             if (scentsToApply.Count == 0) return;
             bool uncapped = RimScentReworkedMod.Settings?.uncappedScents ?? false;
             if (!uncapped)
@@ -320,6 +334,16 @@ namespace RimScentReworked
             if (pawn.Faction != null)
                 return pawn.Faction.HostileTo(Faction.OfPlayer) ? settings.enemyFactionsCanSmell : settings.friendlyFactionsCanSmell;
             return true;
+        }
+
+        private static bool PawnIgnoresScent(Pawn pawn, ThoughtDef thought)
+        {
+            if (pawn.Ideo == null || thought == null) return false;
+            if (AllSmellIgnoredDef != null && pawn.Ideo.HasPrecept(AllSmellIgnoredDef)) return true;
+            float baseMood = thought.stages[0].baseMoodEffect;
+            if (baseMood < 0f && BadSmellIgnoredDef != null && pawn.Ideo.HasPrecept(BadSmellIgnoredDef)) return true;
+            if (baseMood > 0f && GoodSmellIgnoredDef != null && pawn.Ideo.HasPrecept(GoodSmellIgnoredDef)) return true;
+            return false;
         }
 
         private float ThoughtMagnitude(Pawn pawn, ThoughtDef def, int sourceCount)

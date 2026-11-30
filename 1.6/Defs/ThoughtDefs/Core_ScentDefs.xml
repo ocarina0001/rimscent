@@ -251,4 +251,17 @@
         </stages>
     </ThoughtDef>
 
+    <ThoughtDef>
+        <defName>RimScent_Fishy</defName>
+        <durationDays>0.1</durationDays>
+        <stackLimit>4</stackLimit>
+        <stages>
+            <li>
+                <label>fishy smell</label>
+                <description>Smells like fish.</description>
+                <baseMoodEffect>-2</baseMoodEffect>
+            </li>
+        </stages>
+    </ThoughtDef>
+
 </Defs>
